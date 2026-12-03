@@ -22,13 +22,11 @@ body {
   object-fit: cover;
 }
 
-/* picture */
-.picture {
-  width: 720px;
-  height: 566px;
-  border-radius: 0%;
+ .img-fija {
+  width: 100%;
   object-fit: cover;
 }
+
 
 /* header */
 header {
@@ -50,6 +48,7 @@ nav {
 
 .contenedor-imagenes {
   display: flex;
+  object-fit: cover;
   gap: 10px; /* Espacio de separación entre las imágenes */
   align-items: center; /* Alinea las imágenes verticalmente al centro */
 }
