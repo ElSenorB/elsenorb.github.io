@@ -7,6 +7,14 @@
   <atom:link href="https://elsenorb.github.io/rss.xml" rel="self" type="application/rss+xml"/>
 <!-- Cada post debe tener un <item>, los mas recientes primero, obiviamente -->
   <item>
+    <title>El Sanchismo contra la Vida</title>
+    <link>https://elsenorb.github.io/blog/231126.html</link>
+    <guid>https://elsenorb.github.io/blog/231126.html</guid>
+    <pubDate>Thu, 03 Dec 2026 18:16:04 +0200</pubDate>
+    <description>Las ultimas elecciones han cerrado una etapa en nuestra historia y nuestras vidas, y de eso vengo ha hablar</description>
+  </item>
+
+  <item>
     <title>Apelando a la mayoría muere tu genuinidad</title>
     <link>https://elsenorb.github.io/blog/231126.html</link>
     <guid>https://elsenorb.github.io/blog/231126.html</guid>
