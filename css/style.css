@@ -22,11 +22,36 @@ body {
   object-fit: cover;
 }
 
- .img-fija {
-  width: 100%;
+.img-fija {
+  max-width: 100%;
   object-fit: cover;
 }
 
+  .img-fija2 {
+    max-width: 48%;
+    object-fit: cover;
+}
+
+.contenedor-imagenes {
+  display: flex;
+  object-fit: cover;
+  gap: 10px; /* Espacio de separación entre las imágenes */
+  align-items: center; /* Alinea las imágenes verticalmente al centro */
+}
+
+.contenedor-imagenes img {
+  max-width: 100%; /* Hace que la imagen sea adaptable */
+  height: auto;
+}
+
+.contenedor-imagenes2 {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 0.7rem;
+}
 
 /* header */
 header {
@@ -44,18 +69,6 @@ nav {
   gap: 1.5rem;
   justify-content: left;
   margin-bottom: 2rem;
-}
-
-.contenedor-imagenes {
-  display: flex;
-  object-fit: cover;
-  gap: 10px; /* Espacio de separación entre las imágenes */
-  align-items: center; /* Alinea las imágenes verticalmente al centro */
-}
-
-.contenedor-imagenes img {
-  max-width: 100%; /* Hace que la imagen sea adaptable */
-  height: auto;
 }
 
 nav a {
