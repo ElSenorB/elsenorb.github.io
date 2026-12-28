@@ -11,7 +11,8 @@ body {
   max-width: 800px;
   margin: 0 auto;
   padding: 2rem;
-  color: #222;
+  background-color: #121212;   /* ← fondo oscuro */
+  color: #e0e0e0;              /* ← texto claro */
 }
 
 /* avatar */
@@ -27,20 +28,20 @@ body {
   object-fit: cover;
 }
 
-  .img-fija2 {
-    max-width: 48%;
-    object-fit: cover;
+.img-fija2 {
+  max-width: 48%;
+  object-fit: cover;
 }
 
 .contenedor-imagenes {
   display: flex;
   object-fit: cover;
-  gap: 10px; /* Espacio de separación entre las imágenes */
-  align-items: center; /* Alinea las imágenes verticalmente al centro */
+  gap: 10px;
+  align-items: center;
 }
 
 .contenedor-imagenes img {
-  max-width: 100%; /* Hace que la imagen sea adaptable */
+  max-width: 100%;
   height: auto;
 }
 
@@ -73,11 +74,12 @@ nav {
 
 nav a {
   text-decoration: none;
-  color: #0066cc;
+  color: #ff6b6b;              /* ← rojo legible */
 }
 
 nav a:hover {
   text-decoration: underline;
+  color: #ff8585;              /* ← un poco más claro al pasar el ratón */
 }
 
 /* main content */
@@ -90,6 +92,11 @@ h2 {
   margin-top: 1.5rem;
 }
 
+/* Enlaces generales */
 a {
-  color: #0066cc;
-}   
+  color: #ff6b6b;              /* ← rojo legible */
+}
+
+a:hover {
+  color: #ff8585;
+}

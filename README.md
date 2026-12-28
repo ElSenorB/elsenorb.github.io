@@ -1,5 +1,14 @@
-Basicamente es mi pagina web personal, que ahora mismo uso como punto de referencia de mi persona en Internet y como medio de contacto.
+---
+title: "LEEME de mi pagina web"
+---
 
-Tengo planeado añadir una seccion de imagenes, ¡pero no se hacerlo! Tendré que aprenderlo.
+Este es el repositorio de mi pagina web, es muy sencilla y donde he visto conveniente he dejado
+alguna nota, aunque de por si es bastante intuitivo, si nunca has hecho una pagina estas como yo,
+asi que sientete libre de usar la mia como plantilla.
 
-Si eres como yo y quieres copiarme el html, adelante
+![Pagina principal](images/README-preview.webp)
+
+## La actualización del blog está ya automatizada:
+1.    Generas el HTML con *pandoc* -> usando /templates/nuevo-post.sh y ahi
+        **nuevo-post.sh nombre-blog** (sin el .md al final)
+2.    Actualizas blog/index.html y rss.xml con **update-rss.py**
