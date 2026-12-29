@@ -1,0 +1,85 @@
+/* Estilos propios de la sección de fotos.
+   Los colores de fondo y navegación se heredan de ../css/style.css. */
+
+.gallery-grid,
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.15rem;
+  align-items: start;
+  width: 100%;
+}
+
+.gallery-card {
+  min-width: 0;
+}
+
+.gallery-card__link {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+}
+
+.gallery-card__image,
+.photo-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 1;
+  object-fit: cover;
+  background-color: #fff;
+}
+
+.gallery-card__image {
+  transition: opacity 160ms ease;
+}
+
+/* Cada foto interior enlaza al archivo original, que se abre en otra pestaña. */
+.photo-grid > a {
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+
+.photo-grid > a img {
+  transition: opacity 160ms ease;
+}
+
+.photo-grid > a:hover img,
+.photo-grid > a:focus-visible img {
+  opacity: 0.82;
+}
+
+.gallery-card__link:hover .gallery-card__image,
+.gallery-card__link:focus-visible .gallery-card__image {
+  opacity: 0.82;
+}
+
+.gallery-card__title {
+  margin: 0.45rem 0 0;
+  color: #ff6b6b;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+/* En pantallas pequeñas se muestran dos columnas para evitar desbordamientos. */
+@media (max-width: 640px) {
+  .gallery-grid,
+  .photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.8rem;
+  }
+}
+
+/* Aprovecha algo más el espacio en móviles muy estrechos. */
+@media (max-width: 380px) {
+  body {
+    padding: 1rem;
+  }
+
+  .gallery-grid,
+  .photo-grid {
+    gap: 0.65rem;
+  }
+}
