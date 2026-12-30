@@ -11,11 +11,11 @@ asi que sientete libre de usar la mia como plantilla.
 ## La actualización del blog está ya automatizada:
 1.    Generas el HTML con *pandoc* -> usando /templates/nuevo-post.sh y ahi
 ```bash
-        **nuevo-post.sh "nombre-blog" #(sin el .md al final)
+python3 nuevo-post.sh "nombre-blog" #(sin el .md al final)
 ```
 2.    Actualizas blog/index.html y rss.xml con 
 ```bash
-**update-rss.py**
+python3 update-rss.py
 ```
 ## La actualización de Fotos también está automatizada:
 1.  en photos/ con **convertir_a_webp.py** pasas los archivos a WebP, reduces el tamaño y los ajustas a 4:3.
@@ -31,7 +31,7 @@ asi que sientete libre de usar la mia como plantilla.
 
 2.  luego con **generar_galeria.py** crearas un HTML para las fotos que has convertido y añadiras este último al photos/index.html
 ```bash
-python "RUTA/AL/REPOSITORIO/photos/generar_galeria.py" \
+python3 "RUTA/AL/REPOSITORIO/photos/generar_galeria.py" \
   --input "RUTA/A/TUS/FOTOS" \
   --output "RUTA/AL/REPOSITORIO/photos/viaje-2026" \
   --title "Viaje 2026" \

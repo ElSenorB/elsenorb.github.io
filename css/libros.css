@@ -1,0 +1,194 @@
+.libros-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1.5rem 2rem 3rem;
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+.libros-page .libros-header {
+  margin-bottom: 1.7rem;
+}
+
+.libros-page .site-nav {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.libros-page .site-nav a {
+  color: #ff6b6b;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.libros-page .site-nav a:hover {
+  color: #ff8585;
+  text-decoration: underline;
+}
+
+.libros-page .site-nav span {
+  color: #a7a7a7;
+}
+
+.libros-main {
+  min-width: 0;
+}
+
+.libros-banner {
+  width: 100%;
+  margin: 0 0 1.8rem;
+}
+
+.libros-banner img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.libros-intro {
+  margin: 0;
+}
+
+.libros-intro p,
+.archive-2025 p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.libros-divider {
+  display: block;
+  width: 100%;
+  height: 0;
+  margin: 1.8rem 0;
+  border: 0;
+  border-top: 1px solid #555;
+}
+
+.reading-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 236px;
+  align-items: start;
+  column-gap: 1.4rem;
+  row-gap: 1.4rem;
+  min-width: 0;
+}
+
+.reading-copy {
+  min-width: 0;
+}
+
+.current-reading {
+  padding: 0.95rem 1rem 1rem;
+  background: #1b1b1b;
+  border: 1px solid #303030;
+  border-left: 3px solid #ff6b6b;
+}
+
+.libros-page h2 {
+  margin: 0 0 0.45rem;
+  font-size: 1.25rem;
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+.book-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.book-list li {
+  margin: 0.12rem 0;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.book-list strong {
+  font-weight: 700;
+}
+
+.year-reading {
+  margin-top: 1.45rem;
+}
+
+.reading-image {
+  width: 100%;
+  max-width: 236px;
+  margin: 1.3rem 0 0;
+}
+
+.reading-image img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.archive-2025 {
+  margin-top: 2rem;
+}
+
+.archive-2025 > .libros-divider:first-child {
+  margin: 0 0 1.15rem;
+}
+
+.archive-2025 h2 {
+  margin-bottom: 0.35rem;
+}
+
+.archive-divider {
+  margin: 0.2rem 0 0.55rem;
+}
+
+.archive-list li {
+  margin: 0.1rem 0;
+}
+
+@media (max-width: 620px) {
+  .libros-page {
+    padding: 1.2rem 1rem 2.2rem;
+  }
+
+  .libros-page .libros-header {
+    margin-bottom: 1.35rem;
+  }
+
+  .libros-banner {
+    margin-bottom: 1.35rem;
+  }
+
+  .libros-divider {
+    margin: 1.4rem 0;
+  }
+
+  .reading-layout {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 1.2rem;
+  }
+
+  .reading-image {
+    width: min(100%, 236px);
+    margin: 0 auto;
+  }
+
+  .archive-2025 {
+    margin-top: 1.6rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .libros-page {
+    padding-right: 0.85rem;
+    padding-left: 0.85rem;
+  }
+
+  .current-reading {
+    padding: 0.8rem 0.85rem;
+  }
+}
